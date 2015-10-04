@@ -1,33 +1,15 @@
-R1 Game must run on Android devices
+R1 Program is multi-user web application
 
-R2 Game has a Map which have sub sections
+R2 Application has a script which has sub sections
 
-R2.1 Each Subsection has puzzles based on arithmetic, logical reasoning, computer science or mathematics.
+R2.1 Each Subsection has documents or pictures based on digital metadata. 
 
-R2.2 There are a total of 10­-15 puzzles.
+R2.2 There are a total of 10­-15 questions.
 
-Puzzle types:
+R2.3 The pictures can be zoomed in and out.
 
-Number grid puzzle
+R2.4 User can modify and go back to the questions which he already answered.
 
-Graph coloring
+R3 Application can store the answers to the server.
 
-Age puzzle
-
-R2.3 The content of puzzles would be static.
-
-R3 Game must have a story and it might be related to the university.
-
-R4 Target users of the game would be of age 15 years and above.
-
-R5 Game should have a scoring and/or reward system
-
-R6 Game to be open source and noncommercial.
-
-R7 The language of the game is English
-
-R8 Game will be developed using Libgdx framework
-
-R9 Puzzles will be added in XML format
-
-R10 Game must have music and sounds
+R4 Application can give the feedback to user after analyzing the answers.
