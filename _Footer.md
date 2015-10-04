@@ -1,1 +1,0 @@
-https://github.com/TestbedforMetaData/Testbed-for-Meta-Data/wiki/Requirement
