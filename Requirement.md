@@ -1,15 +1,20 @@
 R1 Program is multi-user web application
+R1.1 User can login in to the application with e-mail and password
+R1.2 User can change password
+R1.3 Administrator can add new users to the application
 
 R2 Application has a script which has sub sections
-
-R2.1 Each Subsection has documents or pictures based on digital metadata. 
-
+R2.1 Each Subsection has documents or pictures based on digital metadata.
 R2.2 There are a total of 10­-15 questions.
-
 R2.3 The pictures can be zoomed in and out.
-
 R2.4 User can modify and go back to the questions which he already answered.
 
-R3 Application can store the answers to the server.
+R3 Application can give the feedback to user after analyzing the answers.
+R4 Application stores the answers to the server.
+R5 Administrator can add documents to the application
+R6 Administrator can add questions to the application
 
-R4 Application can give the feedback to user after analyzing the answers.
+R7 Administrator can generate the order of documents and questions shown
+R7.1 Administrator can store the order of document sets
+R8 Administrator can generate reports from the stored answers
+
