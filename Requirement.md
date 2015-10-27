@@ -6,7 +6,7 @@ R1.2 Administrator can change password
 
 R1.3 Administrator can add new users to the application
 
-R2 Application has a script which has sub sections
+R2 Application has two scripts which has sub sections
 
 R2.1 Each Subsection has documents or pictures based on digital metadata.
 
@@ -17,6 +17,8 @@ R2.3 User can modify and go back to the questions which he already answered.
 R2.4 CAPTCHA when submitting the answers.
 
 R2.5 Full name is required for users submitting the answers.
+
+R2.6 Users choose the script randomly.
 
 R3 Application can give the feedback to user after analyzing the answers.
 
